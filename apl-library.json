@@ -1,18 +1,19 @@
 {
-  "name": "crypto_ext",
-  "version": "1.0.0",
-  "title": "مكتبة crypto_ext للغة APL",
-  "description": "كلمات عربية للغة APL تلف Crypto.",
-  "entry": "crypto_ext_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pycryptodome"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "crypto_ext"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-crypto_ext"
+ "name": "crypto_ext",
+ "version": "1.0.0",
+ "title": "مكتبة crypto_ext للغة APL",
+ "description": "كلمات عربية للغة APL تلف Crypto.",
+ "entry": "crypto_ext_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pycryptodome"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "crypto_ext"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-crypto_ext",
+ "package": "crypto"
 }
