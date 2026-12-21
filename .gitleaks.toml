@@ -1,0 +1,21 @@
+# ملفات crypto_ext المولّدة: الاسم عربي والقيمة مسار استيراد بايثون
+# (Crypto.SelfTest.Cipher.test_CBC...)، فـgitleaks بيقرا الاسم اللي فيه KEY
+# كأنه مفتاح سرّي. التنبيه بيرجع من الـcommits اللي الملفات دخلت فيها.
+#
+# الاستثناء على القاعدة نفسها وبشرطين مع بعض (condition = "AND"): المسار المولّد،
+# وشكل القيمة (مسار استيراد). مفيش استثناء على المسار لوحده، فمفتاح حقيقي جوه
+# نفس الملف شكله مش مسار استيراد وبيفضل يتنشر.
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "generated crypto tables: the value is a Python import path"
+condition = "AND"
+paths = [
+  '''^crypto_ext_funcs\.py$''',
+  '''^crypto_ext\.meta\.json$''',
+]
+regexes = ['''^[A-Za-z_][A-Za-z0-9_]*(\.[A-Za-z_][A-Za-z0-9_]*)+$''']
