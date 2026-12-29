@@ -1,3 +1,5 @@
+Last updated: 2026-11-28
+
 # مكتبة crypto_ext للغة APL
 
 كلمات عربية للغة APL تلف Crypto.
